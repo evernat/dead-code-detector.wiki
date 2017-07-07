@@ -4,16 +4,16 @@ Public and protected dead code is a unique feature of DCD in a headless or no-ec
 
 | Rule or Feature | DCD | Eclipse/NetBeans | Findbugs | Checkstyle | PMD | UCDetector (eclipse plugin) |
 |:----------------|:----|:-----------------|:---------|:-----------|:----|:----------------------------|
-| Dead private methods and fields | ![](images/check.gif) | exists | doesn't exist | doesn't exist | exists | doesn't exist |
-| Dead package-private methods and fields | exists | doesn't exist | doesn't exist | doesn't exist | doesn't exist | exists |
-| Dead public or protected methods and fields | exists | doesn't exist | doesn't exist | doesn't exist | doesn't exist | exists |
-| Dead local variable | exists | exists | exists | (DLS) doesn't exist | exists | doesn't exist |
-| Self assignment | exists | exists | exists | doesn't exist | exists | doesn't exist |
-| String toString | exists | doesn't exist | exists | doesn't exist | exists | doesn't exist |
-| Useless initialization | exists | doesn't exist | doesn't exist | exists | doesn't exist | doesn't exist |
-| Xml report | exists | doesn't exist | exists | exists | exists | doesn't exist |
-| Maven2 report plugin | doesn't exist | doesn't exist | exists | exists | exists | doesn't exist |
+| Dead private methods and fields | ![](images/check.gif) | ![](images/check.gif) | ![](images/error.gif) | ![](images/error.gif) | ![](images/check.gif) | ![](images/error.gif) |
+| Dead package-private methods and fields | ![](images/check.gif) | ![](images/error.gif) | ![](images/error.gif) | ![](images/error.gif) | ![](images/error.gif) | ![](images/check.gif) |
+| Dead public or protected methods and fields | ![](images/check.gif) | ![](images/error.gif) | ![](images/error.gif) | ![](images/error.gif) | ![](images/error.gif) | ![](images/check.gif) |
+| Dead local variable | ![](images/check.gif) | ![](images/check.gif) | ![](images/check.gif) | (DLS) ![](images/error.gif) | ![](images/check.gif) | ![](images/error.gif) |
+| Self assignment | ![](images/check.gif) | ![](images/check.gif) | ![](images/check.gif) | ![](images/error.gif) | ![](images/check.gif) | ![](images/error.gif) |
+| String toString | ![](images/check.gif) | ![](images/error.gif) | ![](images/check.gif) | ![](images/error.gif) | ![](images/check.gif) | ![](images/error.gif) |
+| Useless initialization | ![](images/check.gif) | ![](images/error.gif) | ![](images/error.gif) | ![](images/check.gif) | ![](images/error.gif) | ![](images/error.gif) |
+| Xml report | ![](images/check.gif) | ![](images/error.gif) | ![](images/check.gif) | ![](images/check.gif) | ![](images/check.gif) | ![](images/error.gif) |
+| Maven2 report plugin | ![](images/error.gif) | ![](images/error.gif) | ![](images/check.gif) | ![](images/check.gif) | ![](images/check.gif) | ![](images/error.gif) |
 
 Legend:
-exists The feature exists
-doesn't exist The feature doesn't exist 
+![](images/check.gif) The feature exists
+![](images/error.gif) The feature doesn't exist 
