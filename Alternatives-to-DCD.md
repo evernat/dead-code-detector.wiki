@@ -17,3 +17,7 @@ Public and protected dead code is a unique feature of DCD in a headless or no-ec
 Legend:
 ![](images/check.gif) The feature exists
 ![](images/error.gif) The feature doesn't exist 
+
+If I made an error, please send me an email at evernat at free.fr
+
+Of course, Findbugs, Checkstyle, PMD have a lot of other rules and features, such as IDE or Continuous Integration plugins.
