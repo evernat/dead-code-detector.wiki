@@ -20,4 +20,4 @@ Legend:
 
 If I made an error, please send me an email at evernat at free.fr
 
-Of course, Findbugs, Checkstyle, PMD have a lot of other rules and features, such as IDE or Continuous Integration plugins.
+Of course, Findbugs, Checkstyle and PMD have a lot of other rules and features, such as IDE or Continuous Integration plugins.
