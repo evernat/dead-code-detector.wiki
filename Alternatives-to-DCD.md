@@ -4,7 +4,7 @@ Public and protected dead code is a unique feature of DCD in a headless or no-ec
 
 | Rule or Feature | DCD | Eclipse/NetBeans | Findbugs | Checkstyle | PMD | UCDetector (eclipse plugin) |
 |:----------------|:----|:-----------------|:---------|:-----------|:----|:----------------------------|
-| Dead private methods and fields | exists | exists | doesn't exist | doesn't exist | exists | doesn't exist |
+| Dead private methods and fields | ![](../images/check.gif) | exists | doesn't exist | doesn't exist | exists | doesn't exist |
 | Dead package-private methods and fields | exists | doesn't exist | doesn't exist | doesn't exist | doesn't exist | exists |
 | Dead public or protected methods and fields | exists | doesn't exist | doesn't exist | doesn't exist | doesn't exist | exists |
 | Dead local variable | exists | exists | exists | (DLS) doesn't exist | exists | doesn't exist |
