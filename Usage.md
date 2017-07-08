@@ -11,7 +11,7 @@ You can launch the UI offline with a java command :
 1. Download the file dcd.zip from [releases](../releases).
 2. Extract the zip file in a directory
 3. Extract the zip file in a directory and open a command prompt there
-4. Launch java with the command "java -cp dcd.jar;src/main/lib/* dcd.ui.DeadCodeDetectorUI"    (on linux or unix, replace ";" with ":")
+4. Launch java with the command `java -cp dcd.jar;src/main/lib/* dcd.ui.DeadCodeDetectorUI`    (on linux or unix, replace ";" with ":")
 5. In the window, provide a directory (or list of directories, or jar or war files) containing classes to analyze. Note : You can use drag and drop of directories and files to do that.
 6. Then choose the type(s) of dead code to detect (private+package-private and/or protected+public and/or local and/or init). Warning if you try the public type : Public dead code analysis is useless for libraries with a public api for unknown applications. For applications with public type checked, remember to add all users of classes, including libraries, and to add classes filters for these libraries otherwise you will have a lot of false positives.
 7. Optionally, you can also click the "Advanced" button to specify classes and methods/fields filters with [regular expressions](http://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html) or an xml report file.
