@@ -25,4 +25,4 @@ If you want to help, you are welcome!
 
 The simplest thing is for all of you to test your java applications with DCD and report bugs such as false positives or other problems in the [issues](../issues).
 
-You can also submit [pull requests](pulls). It would be great if someone would do a maven report plugin (like checkstyle or pmd).
+You can also submit [pull requests](../pulls). It would be great if someone would do a maven report plugin (like checkstyle or pmd).
