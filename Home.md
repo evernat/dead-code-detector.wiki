@@ -15,6 +15,6 @@ You can read the [usage manual](Usage) to launch and use DCD.
 
 
 The search is very fast (2000 classes/s on warm files) and made by static analysis of compiled classes without running the application or loading classes.
-DCD uses the open-source library ASM to do the job.
+DCD uses the open-source library [ASM](http://asm.ow2.org/) to do the job.
 
 DCD is pronounced "décédé" in French which means "deceased" in English. 
