@@ -9,7 +9,7 @@ Provide a directory of compiled classes, a jar or a war file in the UI and DCD l
 Unread local variables, self assignments, toString on String and useless initializations are also detected.
 Please remember that dead code found by DCD is just suspects.
 DCD can not detect that reflection or other is used: ask to people who know your application.
-You can read the usage manual (TODO) to know how to launch and use DCD. 
+You can read the [usage manual](Usage) to launch and use DCD. 
 
 
 The search is very fast (2000 classes/s on warm files) and made by static analysis of compiled classes without running the application or loading classes.
