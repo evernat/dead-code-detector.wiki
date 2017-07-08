@@ -28,24 +28,24 @@ You can launch DCD in text mode with a java command :
 3. Launch java with the command "java -cp dcd.jar;lib/* dcd.DeadCodeDetector c:/myProject/dcdConfig.properties"    (on linux or unix, replace ";" with ":")
 4. Where "c:/myProject/dcdConfig.properties" is the path and name of a properties file which contains parameters values like this sample configuration :
 ```
-        #directory, or list of directories, containing classes to analyze
-        directories = ./classes,\
-        ./lib/mylib.jar
-        #[optional] regexp, or list of regexp, of classes to exclude (ex : mypackage.*)
-        excludedClasses = mylib.*
-        #[optional] regexp, or list of regexp, of methods or fields to exclude (ex : get.*)
-        excludedMethods =
-        #[optional] detect private and package-private dead code (true by default)
-        privateDeadCode = true
-        #[optional] detect also public and protected dead code (false by default)
-        publicDeadCode = false
-        #[optional] detect also dead local variables (and self assignments and toString on String, false by default)
-        localDeadCode = false
-        #[optional] detect also useless initializations (false by default)
-        initDeadCode = false
-        #[optional] report to a file in xml format and not to standard output (standard output and no xml by default)
-        #On Windows, use '/' in place of '\' which is an escape character
-        xmlReportFile =
+#directory, or list of directories, containing classes to analyze
+directories = ./classes,\
+./lib/mylib.jar
+#[optional] regexp, or list of regexp, of classes to exclude (ex : mypackage.*)
+excludedClasses = mylib.*
+#[optional] regexp, or list of regexp, of methods or fields to exclude (ex : get.*)
+excludedMethods =
+#[optional] detect private and package-private dead code (true by default)
+privateDeadCode = true
+#[optional] detect also public and protected dead code (false by default)
+publicDeadCode = false
+#[optional] detect also dead local variables (and self assignments and toString on String, false by default)
+localDeadCode = false
+#[optional] detect also useless initializations (false by default)
+initDeadCode = false
+#[optional] report to a file in xml format and not to standard output (standard output and no xml by default)
+#On Windows, use '/' in place of '\' which is an escape character
+xmlReportFile =
 ```
 ## Launching from an ant script
 
@@ -54,7 +54,8 @@ You can launch DCD from an ant script like in the following one:
 ```
 <project basedir=".">
   <target name="dcd">
-    <java dir="." classname="dcd.DeadCodeDetector" fork="true" timeout="600000" maxmemory="128m" failonerror="true">
+    <java dir="." classname="dcd.DeadCodeDetector" fork="true" timeout="600000" 
+          maxmemory="128m" failonerror="true">
       <classpath>
         <pathelement location="dcd.jar" />
 	<fileset dir="src/main/lib" includes="*.jar" />
