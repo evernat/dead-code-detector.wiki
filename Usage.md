@@ -4,7 +4,7 @@ This is the usage manual for DCD (Dead Code Detector).
 
 Note that analysis of directories of classes is faster than analysis of jar or war files, because there is no need to uncompress and so less IO on disk. So if you are really concerned about the duration, directories of classes is the preferred choice.
 
-### Launching the UI
+## Launching the UI
 
 You can launch the UI offline with a java command :
 
@@ -19,7 +19,7 @@ You can launch the UI offline with a java command :
 
 Optionally if you have multiple configurations, you can add to the java command an application argument with the path and name of a properties file like the one described in the next paragraph.
 
-### Launching in text mode
+## Launching in text mode
 
 You can launch DCD in text mode with a java command :
 
@@ -47,7 +47,7 @@ You can launch DCD in text mode with a java command :
         #On Windows, use '/' in place of '\' which is an escape character
         xmlReportFile =
 ```
-### Launching from an ant script
+## Launching from an ant script
 
 You can launch DCD from an ant script like in the following one:
 
