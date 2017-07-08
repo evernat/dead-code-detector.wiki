@@ -5,7 +5,7 @@ If you are a developer or a tech lead, Dead Code Detector (DCD) simply finds nev
 Deleting [dead code](http://en.wikipedia.org/wiki/Unreachable_code) helps to reduce cost of maintenance and to improve quality of code,
 and as a side effect it improves code coverage metrics of tests by deleting code that can't be tested.
 
-![](images/screenshot.png)
+![](wiki/images/screenshot.png)
 
 Provide a directory of compiled classes, a jar or a war file in the UI and DCD lists suspects of dead code. Dead code found can be private, package-private and even protected or public.
 Unread local variables, self assignments, toString on String and useless initializations are also detected.
