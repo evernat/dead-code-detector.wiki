@@ -52,17 +52,17 @@ You can launch DCD in text mode with a java command :
 You can launch DCD from an ant script like in the following one:
 
 ```
-    <project basedir=".">
-     <target name="dcd">
-      <java dir="." classname="dcd.DeadCodeDetector" fork="true" timeout="600000" maxmemory="128m" failonerror="true">
-       <classpath>
+<project basedir=".">
+  <target name="dcd">
+    <java dir="." classname="dcd.DeadCodeDetector" fork="true" timeout="600000" maxmemory="128m" failonerror="true">
+      <classpath>
         <pathelement location="dcd.jar" />
 	<fileset dir="src/main/lib" includes="*.jar" />
-       </classpath>
-       <arg file="dcdConfig.properties" />
-      </java>
-     </target>
-    </project>
+      </classpath>
+      <arg file="dcdConfig.properties" />
+    </java>
+  </target>
+</project>
 ```
 
 Where "dcdConfig.properties" is the path and name of a properties file which contains parameters values like the sample configuration in the previous paragraph.
