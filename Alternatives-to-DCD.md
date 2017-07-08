@@ -2,7 +2,7 @@ This page lists and compares some free alternatives to DCD (Dead Code Detector).
 
 As said below, static analysis of public, protected or package-private dead code in a java application is the almost unique feature of DCD. Public and protected dead code is a unique feature of DCD in a headless or no-eclipse world.
 
-| Rule or Feature | [DCD](https://github.com/evernat/dead-code-detector/wiki) or [DCD Netbeans plugin](http://plugins.netbeans.org/plugin/50005/dead-code-detector) | [Eclipse](http://www.eclipse.org)/[NetBeans](http://www.netbeans.org) | [Findbugs](http://findbugs.sourceforge.net/) | [Checkstyle](http://checkstyle.sourceforge.net/) | [PMD](https://pmd.github.io/) | [UCDetector](http://www.ucdetector.org/) (eclipse plugin) |
+| Rule or Feature | [DCD](https://github.com/evernat/dead-code-detector/wiki) or [DCD Netbeans plugin](http://plugins.netbeans.org/plugin/50005/dead-code-detector) | [Eclipse](http://www.eclipse.org)/[NetBeans](http://www.netbeans.org) | [Findbugs](http://findbugs.sourceforge.net/) | [Checkstyle](http://checkstyle.sourceforge.net/) | [PMD](https://pmd.github.io/) | [UCDetector eclipse plugin](http://www.ucdetector.org/) |
 |:----------------|:----|:-----------------|:---------|:-----------|:----|:----------------------------|
 | Dead private methods and fields | ![](images/check.gif) | ![](images/check.gif) | ![](images/error.gif) | ![](images/error.gif) | ![](images/check.gif) | ![](images/error.gif) |
 | Dead package-private methods and fields | ![](images/check.gif) | ![](images/error.gif) | ![](images/error.gif) | ![](images/error.gif) | ![](images/error.gif) | ![](images/check.gif) |
