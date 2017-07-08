@@ -2,7 +2,7 @@ This page is the "Frequently" Asked Questions for DCD (Dead Code Detector).
 
 ### Java sources are not needed for the analysis?
 No.
-Java sources (*.java files) are not needed. The search is made by static analysis of compiled classes (*.class or *.jar or *.war files).
+Java sources (`*.java` files) are not needed. The search is made by static analysis of compiled classes (*.class or *.jar or *.war files).
 
 ### Can I suppress a suspect in the analysis with @SuppressWarnings?
 Not for the moment.
